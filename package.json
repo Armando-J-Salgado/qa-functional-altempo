@@ -1,0 +1,21 @@
+{
+  "name": "boilerlate-project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1",
+    "checkly": "latest",
+    "dotenv": "^16.0.0",
+    "jiti": "^2"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.3.0"
+  }
+}
